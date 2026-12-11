@@ -1,1 +1,1 @@
-# enewable-energy-growth-europe-panel
+# renewable-energy-growth-europe-panel
