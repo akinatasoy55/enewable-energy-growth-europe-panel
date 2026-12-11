@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the doctoral dissertation below."
+authors:
+  - family-names: "Atasoy"
+    given-names: "Ahmet Akın"
+title: "The Impact of Renewable Energy on Economic Growth in Selected European Countries and Türkiye (2000–2023): Econometric Replication Package"
+type: software
+year: 2026
+institution:
+  name: "Ondokuz Mayıs University, Institute of Social Sciences"
